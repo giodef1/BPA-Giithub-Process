@@ -1,3 +1,4 @@
+# Inventory stock reservation management
 def reserve_stock(available, requested):
     if available < 0:
         raise ValueError("Invalid stock")

@@ -8,4 +8,4 @@ def reserve_stock(available, requested):
     if requested > available:
         raise ValueError("Insufficient stock")
 
-    return available - requested
+    return available + requested
